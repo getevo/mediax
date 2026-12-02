@@ -11,8 +11,8 @@ Database:
   Type: mysql
   Server: host.docker.internal:3306
   Database: "mediax"
-  Username: admin
-  Password: "REMOVED"
+  # Set Username and Password locally (env DATABASE.USERNAME / DATABASE.PASSWORD or your own
+  # untracked copy of this file). Never commit real credentials.
 HTTP:
   BodyLimit: 25mb
   CaseSensitive: false
